@@ -3,10 +3,10 @@
   <h1>Production AI Agent Starter</h1>
   <p><strong>守住每一层边界，构建真正能上线的 AI Agent 系统</strong></p>
   <p>
-    <a href="https://ruzonfang.net">🌐 官方网站（免费试读）</a> ·
-    <a href="#-快速运行零-api-key">🚀 快速运行</a> ·
-    <a href="#-完整-6-大出版级体系">📚 6 大系列路线图</a> ·
-    <a href="#-加入-g-lab-智能体工程实验室">✨ 加入社区</a>
+    <a href="https://ruzonfang.net">官方网站</a> ·
+    <a href="https://ruzonfang.net/courses">全部课程</a> ·
+    <a href="https://ruzonfang.net/learn">试看 0.1 / 1.1 视频</a> ·
+    <a href="https://ruzonfang.net/roadmap">成长路线图</a>
   </p>
 </div>
 
@@ -52,27 +52,14 @@ pytest -v test_react_agent.py
 
 ---
 
-## 📚 完整 6 大出版级体系（共 136 讲）
+## 📚 完整学习中心与课程体系
 
-本公开仓库为入门与底层原理精选；完整的 **6 大独立系列精装电子书、1080p 动效精讲视频、企业级混合 RAG、LangGraph 人工审批、MCP 治理及 2 大求职王牌全栈项目** 在 **`G-Lab 智能体工程实验室`** 持续连载交付：
+本公开仓库为开源起步精选；完整的 **1080p 原画精讲视频、完整精排电子书、全套 42 讲工业级源码与持续扩充的 AI 工程系列** 均已在 G-Lab 官方学习中心上线：
 
-- **Series 00 · 《现代 Python 工程实战》**（24 讲 · 零基础到异步后端）
-- **Series 01 · 《生产级 AI Agent 工程实战》**（42 讲旗舰主线 · 双全栈项目 + 20 道高频面试题）
-- **Series 02 · 《生产级 AI Agent 设计模式》**（24 讲 · 21 大生产模式 + 10 大反模式红宝书）
-- **Series 03 · 《从零手写 Coding Agent 运行时内核》**（16 讲 · 会话树 / Steering 队列 / 自动压缩 / Docker 沙箱）
-- **Series 04 · 《企业级 RAG 与防幻觉评测实战》**（18 讲 · PDF 表格 / 混合召回 / 错引拦截 / 黄金集 CI）
-- **Series 05 · 《MCP 协议、Skills 与企业工具治理》**（12 讲 · 手写 MCP Server / 渐进披露 / 写操作幂等）
+- 🌐 **官方网站**：https://ruzonfang.net
+- 🎬 **免费试看 0.1 / 1.1 高清视频**：https://ruzonfang.net/learn
+- 📚 **全部课程广场**：https://ruzonfang.net/courses
+- 🧭 **AI 工程成长路线图（6 大阶段 · 36 项能力）**：https://ruzonfang.net/roadmap
+- 📝 **G-Lab 专栏与 AI 热点**：https://ruzonfang.net/articles
 
-👉 在线免费试读第 1.1 讲完整样章与查看全系列目录：**https://ruzonfang.net**
-
----
-
-## ✨ 加入 G-Lab 智能体工程实验室
-
-如果这个仓库对你有帮助，欢迎先点右上角 **⭐ Star** 支持一下！
-想系统吃透生产级 Agent 开发、获取完整 6 大系列精装电子书、1080p 精讲视频、双企业级王牌项目源码与主笔 **赖客（Like）** 专属答疑，欢迎微信扫码加入知识星球：
-
-<div align="center">
-  <img src="assets/xingqiu_qr.png" width="210" alt="G-Lab 智能体工程实验室知识星球" />
-  <p><sub>微信扫码加入「G-Lab 智能体工程实验室」· 早鸟阶梯价开放中 · 官方支持 3 天无理由退款</sub></p>
-</div>
+如果这个仓库对你有帮助，欢迎点右上角 **⭐ Star** 支持！有任何课程咨询，可直接访问 https://ruzonfang.net 点击右下角在线客服。
