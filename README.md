@@ -33,6 +33,8 @@
 
 推荐使用 `uv`（或任意 Python 3.11+ 环境）：
 
+- 📥 **一键直接下载打包好的代码包（不熟悉 Git 的新手推荐）**：[点击下载 G-Lab_Starter_Labs_v1.zip](https://github.com/lai3424/production-ai-agent-starter/raw/main/downloads/G-Lab_Starter_Labs_v1.zip)
+
 ```bash
 # 1. 克隆仓库
 git clone https://github.com/lai3424/production-ai-agent-starter.git
